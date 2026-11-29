@@ -1,5 +1,5 @@
 {
-    "version": "0.19.1",
+    "version": "0.20.0",
     "description": "Arena bomber game in a low-poly dungeon",
     "homepage": "https://github.com/ImAHungover/lore-bomber-releases",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Scores and settings are kept in $env:APPDATA\\Godot\\app_userdata\\Lore Bomber",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ImAHungover/lore-bomber-releases/releases/download/v0.19.1/LoreBomber-windows.zip",
-            "hash": "abd5aa143780047952cddccded63de52d6c770a70af7bc91faada9f74f661334"
+            "url": "https://github.com/ImAHungover/lore-bomber-releases/releases/download/v0.20.0/LoreBomber-windows.zip",
+            "hash": "69e2f8eff2bbf6c46d70de3dafdda41c951276fbf16010cd705d60cd39a7e07d"
         }
     },
     "extract_dir": "windows",
